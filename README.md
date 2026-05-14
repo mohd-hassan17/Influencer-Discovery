@@ -19,11 +19,11 @@ This FastAPI backend discovers YouTube creators by keyword, region, and language
 
 Frontend
 
-[Add Vercel Frontend Link Here]
+https://influencer-discovery-lemon.vercel.app/
 
 Backend API
 
-[Add Render/Railway Backend Link Here]
+https://influencer-engine-api.onrender.com
 
 Loom Demo
 
