@@ -1,0 +1,226 @@
+{
+  "exported_at": "2026-05-14 14:20:42",
+  "total": 5,
+  "results": [
+    {
+      "channel_name": "freeCodeCamp.org",
+      "channel_id": "UC8butISFwT-Wl7EV0hUK0BQ",
+      "subscriber_count": "11600000",
+      "total_views": "970589772",
+      "channel_url": "https://www.youtube.com/channel/UC8butISFwT-Wl7EV0hUK0BQ",
+      "recent_videos": [
+        {
+          "title": "Claude Code for Beginners Tutorial",
+          "views": "38503",
+          "upload_date": "2026-05-13",
+          "video_url": "https://www.youtube.com/watch?v=gh2_PhgZGsM"
+        },
+        {
+          "title": "Stop choosing between learning coding fundamentals and learning to use AI. Do both.",
+          "views": "5913",
+          "upload_date": "2026-05-13",
+          "video_url": "https://www.youtube.com/watch?v=w_nSaJRzLw4"
+        },
+        {
+          "title": "Are you familiar with the Zen of Python? Estefania breaks down the principles here.",
+          "views": "8164",
+          "upload_date": "2026-05-12",
+          "video_url": "https://www.youtube.com/watch?v=SXfDBlyqkNQ"
+        },
+        {
+          "title": "Build something real first, then sell it",
+          "views": "4514",
+          "upload_date": "2026-05-11",
+          "video_url": "https://www.youtube.com/watch?v=shN9XmVABnY"
+        },
+        {
+          "title": "Why big apps choose web over native",
+          "views": "2401",
+          "upload_date": "2026-05-10",
+          "video_url": "https://www.youtube.com/watch?v=Lkyr4k0qmF4"
+        }
+      ],
+      "creator_score": 98,
+      "status": "active",
+      "avg_recent_views": 11899,
+      "upload_frequency": "1.67 uploads/month",
+      "last_upload_date": "2026-05-13"
+    },
+    {
+      "channel_name": "CodeWithHarry",
+      "channel_id": "UCeVMnSShP_Iviwkknt83cww",
+      "subscriber_count": "9640000",
+      "total_views": "1096991174",
+      "channel_url": "https://www.youtube.com/channel/UCeVMnSShP_Iviwkknt83cww",
+      "recent_videos": [
+        {
+          "title": "Bet u cant answer - Python edition!",
+          "views": "68248",
+          "upload_date": "2026-04-25",
+          "video_url": "https://www.youtube.com/watch?v=wpV16TJPwng"
+        },
+        {
+          "title": "This AI just replaced Designers 😮",
+          "views": "130700",
+          "upload_date": "2026-04-23",
+          "video_url": "https://www.youtube.com/watch?v=OLF3FP8LIZA"
+        },
+        {
+          "title": "You cant answer this or...can you?",
+          "views": "57703",
+          "upload_date": "2026-04-20",
+          "video_url": "https://www.youtube.com/watch?v=Xn57hMVssjU"
+        },
+        {
+          "title": "How is this possible?",
+          "views": "62742",
+          "upload_date": "2026-04-17",
+          "video_url": "https://www.youtube.com/watch?v=2GVbGEXwXxk"
+        },
+        {
+          "title": "GTA 6 got hacked again!",
+          "views": "327224",
+          "upload_date": "2026-04-16",
+          "video_url": "https://www.youtube.com/watch?v=WxSiBdHHJEQ"
+        }
+      ],
+      "creator_score": 95,
+      "status": "active",
+      "avg_recent_views": 129323,
+      "upload_frequency": "1.67 uploads/month",
+      "last_upload_date": "2026-04-25"
+    },
+    {
+      "channel_name": "Visual Studio Code",
+      "channel_id": "UCs5Y5_7XK8HLDX0SLNwkd3w",
+      "subscriber_count": "1010000",
+      "total_views": "89879132",
+      "channel_url": "https://www.youtube.com/channel/UCs5Y5_7XK8HLDX0SLNwkd3w",
+      "recent_videos": [
+        {
+          "title": "Introducing the VS Code Agents Window (Preview)",
+          "views": "4799",
+          "upload_date": "2026-05-13",
+          "video_url": "https://www.youtube.com/watch?v=DC_z7VjJCJM"
+        },
+        {
+          "title": "VS Code’s Integrated Browser: Faster Web Development Without Leaving the Editor",
+          "views": "7150",
+          "upload_date": "2026-05-12",
+          "video_url": "https://www.youtube.com/watch?v=X4nkmLkKGKI"
+        },
+        {
+          "title": "Let it Cook - TypeScript 7 Websites from Scratch",
+          "views": "2874",
+          "upload_date": "2026-05-09",
+          "video_url": "https://www.youtube.com/watch?v=H67pLeZh5jc"
+        },
+        {
+          "title": "VS Code Release Highlights - April 2026",
+          "views": "5345",
+          "upload_date": "2026-05-07",
+          "video_url": "https://www.youtube.com/watch?v=JiMap1t4okA"
+        },
+        {
+          "title": "Agent Mode with skills, hooks, instructions and more - Sessions 1-8",
+          "views": "10289",
+          "upload_date": "2026-05-06",
+          "video_url": "https://www.youtube.com/watch?v=9PUt81AjfmA"
+        }
+      ],
+      "creator_score": 95,
+      "status": "active",
+      "avg_recent_views": 6091,
+      "upload_frequency": "1.67 uploads/month",
+      "last_upload_date": "2026-05-13"
+    },
+    {
+      "channel_name": "Code Monkey",
+      "channel_id": "UCFK6NCbuCIVzA6Yj1G_ZqCg",
+      "subscriber_count": "597000",
+      "total_views": "68379392",
+      "channel_url": "https://www.youtube.com/channel/UCFK6NCbuCIVzA6Yj1G_ZqCg",
+      "recent_videos": [
+        {
+          "title": "Unique Mechanics in 30 SECONDS - Nimbatus (Ship Building)",
+          "views": "1938",
+          "upload_date": "2026-05-13",
+          "video_url": "https://www.youtube.com/watch?v=i8KhQChcJUU"
+        },
+        {
+          "title": "What Streaming Software do you use?",
+          "views": "7621",
+          "upload_date": "2026-05-12",
+          "video_url": "https://www.youtube.com/watch?v=rjqvJcp8-OE"
+        },
+        {
+          "title": "Unity AI SURPRISED me!",
+          "views": "10409",
+          "upload_date": "2026-05-11",
+          "video_url": "https://www.youtube.com/watch?v=pV-tmNmJFjY"
+        },
+        {
+          "title": "How to make different Levels or Maps for your Games!",
+          "views": "9910",
+          "upload_date": "2026-05-11",
+          "video_url": "https://www.youtube.com/watch?v=ZEM0nWFylAE"
+        },
+        {
+          "title": "FREE Game Dev Mechanic Challenges! Traffic System and Keypad Access (Learn by DOING!)",
+          "views": "2365",
+          "upload_date": "2026-05-10",
+          "video_url": "https://www.youtube.com/watch?v=_7ACFqhnxTw"
+        }
+      ],
+      "creator_score": 93,
+      "status": "active",
+      "avg_recent_views": 6449,
+      "upload_frequency": "1.67 uploads/month",
+      "last_upload_date": "2026-05-13"
+    },
+    {
+      "channel_name": "Code Bullet",
+      "channel_id": "UC0e3QhIYukixgh5VVpKHH9Q",
+      "subscriber_count": "3450000",
+      "total_views": "300554576",
+      "channel_url": "https://www.youtube.com/channel/UC0e3QhIYukixgh5VVpKHH9Q",
+      "recent_videos": [
+        {
+          "title": "Can I remake those SH*TTY mobile games in 1 HOUR? ...again",
+          "views": "2026694",
+          "upload_date": "2026-04-17",
+          "video_url": "https://www.youtube.com/watch?v=iPqkxKao6Bk"
+        },
+        {
+          "title": "A.I. Learns To Play HAPPY WHEELS",
+          "views": "2958109",
+          "upload_date": "2026-02-17",
+          "video_url": "https://www.youtube.com/watch?v=0EVEzVz1iTY"
+        },
+        {
+          "title": "I Paid 5 Game Developers $1,000 to Make the Same Game.",
+          "views": "1829221",
+          "upload_date": "2026-01-10",
+          "video_url": "https://www.youtube.com/watch?v=kWFOeEB1qcI"
+        },
+        {
+          "title": "I Made the Same Game in 10 Mins vs 1 Hour vs 10 Hours",
+          "views": "1286294",
+          "upload_date": "2025-09-30",
+          "video_url": "https://www.youtube.com/watch?v=oLF_mxPfL0I"
+        },
+        {
+          "title": "Snake But Eating Deletes A Random System 32 File",
+          "views": "3438294",
+          "upload_date": "2025-08-30",
+          "video_url": "https://www.youtube.com/watch?v=2YdPIB7wVFk"
+        }
+      ],
+      "creator_score": 90,
+      "status": "active",
+      "avg_recent_views": 2307722,
+      "upload_frequency": "0.67 uploads/month",
+      "last_upload_date": "2026-04-17"
+    }
+  ]
+}

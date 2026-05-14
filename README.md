@@ -15,6 +15,30 @@ This FastAPI backend discovers YouTube creators by keyword, region, and language
 - 2-second delay between YouTube API requests
 - Graceful fallback values for unavailable metrics
 
+## Live Demo
+
+Frontend
+
+[Add Vercel Frontend Link Here]
+
+Backend API
+
+[Add Render/Railway Backend Link Here]
+
+Loom Demo
+
+https://www.loom.com/share/0d43d0794cbd4d1f861083c1cce2f8ef
+
+![alt text](images/image-3.png)
+
+![alt text](images/image.png)
+
+![alt text](images/image-1.png)
+
+CSV / JSON Export
+
+![alt text](images/image-2.png)
+
 ## Setup
 
 ### 1. Create a YouTube API key
@@ -209,6 +233,29 @@ Checks server status and whether `YOUTUBE_API_KEY` is loaded.
 - Creator-level failures are caught and logged.
 - The audit continues even if one creator has missing metadata, restricted metrics, deleted videos, or unavailable upload playlists.
 
+## Frontend Experience
+
+The frontend is built with Next.js and Tailwind CSS and provides a responsive dashboard experience for influencer discovery and auditing.
+
+### Features
+
+* Keyword-based influencer discovery
+* Region and language filtering
+* Progressive audit loading states
+* Responsive creator analytics cards
+* Real-time audit progress tracking
+* CSV and JSON export actions
+* Mobile-first responsive layout
+* Modern SaaS-inspired UI
+
+### Frontend Workflow
+
+```text
+Search → Discover Creators → Audit Metadata → Display Insights → Export Results
+```
+
+The frontend first calls `/search` for instant creator discovery, then progressively enriches creator cards using `/audit` for a smoother UX experience.
+
 Example terminal logs:
 
 ```text
@@ -241,15 +288,43 @@ Use these settings:
 
 ```text
 influencer-engine/
-├── main.py          # FastAPI app, search routes, full CSV pipeline
-├── metadata.py      # Audit models, YouTube metadata helpers, /audit routes
-├── export.py        # CSV/JSON export helpers and routes
-├── requirements.txt
-├── .env
-├── .env.example
-├── outputs/
-└── README.md
+│
+├── backend/
+│   ├── app/
+│   │   ├── main.py            # FastAPI app and search routes
+│   │   ├── metadata.py        # Audit engine and metadata extraction
+│   │   └── export.py          # CSV/JSON export utilities
+│   │
+│   ├── requirements.txt
+│   ├── .env.example
+│   ├── outputs/               # Generated CSV/JSON exports
+│   └── README.md
+│
+├── frontend/
+│   ├── app/
+│   │   ├── page.tsx           # Main dashboard page
+│   │   ├── layout.tsx         # Root layout
+│   │   └── globals.css        # Global styles and theme
+│   │
+│   ├── components/
+│   │   ├── SearchForm.tsx     # Filters and search UI
+│   │   ├── ChannelCard.tsx    # Creator result cards
+│   │   ├── ResultsTable.tsx   # Responsive results grid
+│   │   ├── ProgressBar.tsx    # Audit progress tracking
+│   │   └── ExportBar.tsx      # CSV/JSON export actions
+│   │
+│   ├── lib/
+│   │   └── api.ts             # Backend API integration
+│   │
+│   ├── public/
+│   ├── package.json
+│   └── .env.local
+│
+└── sample_outputs/
+    ├── influencer_audit.csv
+    └── influencer_audit.json
 ```
+
 
 ## Compatibility
 
